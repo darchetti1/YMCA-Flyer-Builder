@@ -1,0 +1,314 @@
+{
+  "min_type_pt": 10,
+  "min_contrast_normal": 4.5,
+  "min_contrast_large": 3.0,
+  "approved_font_families": [
+    "Verdana",
+    "Cachet"
+  ],
+  "looks": {
+    "community_event": {
+      "label": "Community Event",
+      "template": "banded.html",
+      "use_for": "General community events and announcements open to members and the public",
+      "palette_family": "Blue",
+      "colors": {
+        "light": "#00AEEF",
+        "medium": "#0089D0",
+        "dark": "#0060AF",
+        "cta": "#FCAE17",
+        "cta_text": "#1B1B1B",
+        "white": "#FFFFFF",
+        "black": "#000000",
+        "draft": "#A92B31",
+        "text": "#1B1B1B"
+      },
+      "sizes_pt": {
+        "headline_max": 40,
+        "when_line": 19,
+        "body": 13,
+        "label": 10.5,
+        "cta": 16,
+        "banner": 10
+      },
+      "required": [
+        "title",
+        "when",
+        "location"
+      ],
+      "optional": [
+        "subtitle",
+        "description",
+        "cost",
+        "contact",
+        "cta_text",
+        "cta_url",
+        "photo",
+        "partner_logos"
+      ],
+      "max_chars": {
+        "title": 60,
+        "subtitle": 70,
+        "description": 220,
+        "location": 90,
+        "when": 60,
+        "cost": 40,
+        "contact": 70,
+        "cta_text": 28,
+        "cta_url": 50
+      },
+      "contrast_pairs": [
+        {
+          "name": "Headline on band",
+          "fg": "white",
+          "bg": "dark",
+          "large": true
+        },
+        {
+          "name": "Date and time line on band",
+          "fg": "white",
+          "bg": "dark",
+          "large": true
+        },
+        {
+          "name": "Subtitle on band",
+          "fg": "white",
+          "bg": "dark",
+          "large": false
+        },
+        {
+          "name": "Body text on white",
+          "fg": "text",
+          "bg": "white",
+          "large": false
+        },
+        {
+          "name": "Detail labels on white",
+          "fg": "dark",
+          "bg": "white",
+          "large": false
+        },
+        {
+          "name": "Call to action text on yellow",
+          "fg": "cta_text",
+          "bg": "cta",
+          "large": true
+        },
+        {
+          "name": "Logo (white) on circle",
+          "fg": "white",
+          "bg": "dark",
+          "large": true
+        },
+        {
+          "name": "Draft banner text",
+          "fg": "white",
+          "bg": "draft",
+          "large": false
+        }
+      ]
+    },
+    "building_connections": {
+      "label": "Building Connections",
+      "template": "banded.html",
+      "use_for": "Connection and belonging events such as coffee socials and member gatherings",
+      "palette_family": "Purple",
+      "colors": {
+        "light": "#C6168D",
+        "medium": "#C6168D",
+        "dark": "#92278F",
+        "cta": "#FCAE17",
+        "cta_text": "#1B1B1B",
+        "white": "#FFFFFF",
+        "black": "#000000",
+        "draft": "#A92B31",
+        "text": "#1B1B1B"
+      },
+      "sizes_pt": {
+        "headline_max": 40,
+        "when_line": 19,
+        "body": 13,
+        "label": 10.5,
+        "cta": 16,
+        "banner": 10
+      },
+      "required": [
+        "title",
+        "when",
+        "location"
+      ],
+      "optional": [
+        "subtitle",
+        "description",
+        "cost",
+        "contact",
+        "cta_text",
+        "cta_url",
+        "photo",
+        "partner_logos"
+      ],
+      "max_chars": {
+        "title": 60,
+        "subtitle": 70,
+        "description": 220,
+        "location": 90,
+        "when": 60,
+        "cost": 40,
+        "contact": 70,
+        "cta_text": 28,
+        "cta_url": 50
+      },
+      "contrast_pairs": [
+        {
+          "name": "Headline on band",
+          "fg": "white",
+          "bg": "dark",
+          "large": true
+        },
+        {
+          "name": "Date and time line on band",
+          "fg": "white",
+          "bg": "dark",
+          "large": true
+        },
+        {
+          "name": "Subtitle on band",
+          "fg": "white",
+          "bg": "dark",
+          "large": false
+        },
+        {
+          "name": "Body text on white",
+          "fg": "text",
+          "bg": "white",
+          "large": false
+        },
+        {
+          "name": "Detail labels on white",
+          "fg": "dark",
+          "bg": "white",
+          "large": false
+        },
+        {
+          "name": "Call to action text on yellow",
+          "fg": "cta_text",
+          "bg": "cta",
+          "large": true
+        },
+        {
+          "name": "Logo (white) on circle",
+          "fg": "white",
+          "bg": "dark",
+          "large": true
+        },
+        {
+          "name": "Draft banner text",
+          "fg": "white",
+          "bg": "draft",
+          "large": false
+        }
+      ]
+    },
+    "sporting_event": {
+      "label": "Sporting Event",
+      "template": "banded.html",
+      "use_for": "Sporting events, tournaments, and youth sports",
+      "palette_family": "Red",
+      "colors": {
+        "light": "#F15922",
+        "medium": "#ED1C24",
+        "dark": "#A92B31",
+        "cta": "#FCAE17",
+        "cta_text": "#1B1B1B",
+        "white": "#FFFFFF",
+        "black": "#000000",
+        "draft": "#A92B31",
+        "text": "#1B1B1B"
+      },
+      "sizes_pt": {
+        "headline_max": 40,
+        "when_line": 19,
+        "body": 13,
+        "label": 10.5,
+        "cta": 16,
+        "banner": 10
+      },
+      "required": [
+        "title",
+        "when",
+        "location"
+      ],
+      "optional": [
+        "subtitle",
+        "description",
+        "cost",
+        "contact",
+        "cta_text",
+        "cta_url",
+        "photo",
+        "partner_logos"
+      ],
+      "max_chars": {
+        "title": 60,
+        "subtitle": 70,
+        "description": 220,
+        "location": 90,
+        "when": 60,
+        "cost": 40,
+        "contact": 70,
+        "cta_text": 28,
+        "cta_url": 50
+      },
+      "contrast_pairs": [
+        {
+          "name": "Headline on band",
+          "fg": "white",
+          "bg": "dark",
+          "large": true
+        },
+        {
+          "name": "Date and time line on band",
+          "fg": "white",
+          "bg": "dark",
+          "large": true
+        },
+        {
+          "name": "Subtitle on band",
+          "fg": "white",
+          "bg": "dark",
+          "large": false
+        },
+        {
+          "name": "Body text on white",
+          "fg": "text",
+          "bg": "white",
+          "large": false
+        },
+        {
+          "name": "Detail labels on white",
+          "fg": "dark",
+          "bg": "white",
+          "large": false
+        },
+        {
+          "name": "Call to action text on yellow",
+          "fg": "cta_text",
+          "bg": "cta",
+          "large": true
+        },
+        {
+          "name": "Logo (white) on circle",
+          "fg": "white",
+          "bg": "dark",
+          "large": true
+        },
+        {
+          "name": "Draft banner text",
+          "fg": "white",
+          "bg": "draft",
+          "large": false
+        }
+      ]
+    }
+  }
+}
